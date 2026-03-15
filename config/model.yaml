@@ -1,0 +1,9 @@
+backbone_model: distilbert-base-uncased
+max_length: 192
+dropout: 0.1
+use_dcpe: true
+use_span_graph: true
+use_implicit_trigger: true
+use_temporal_user: true
+use_ensemble: true
+num_labels: 2

@@ -1,0 +1,13 @@
+output_dir: checkpoints/baseline
+logging_dir: logs
+num_train_epochs: 3
+learning_rate: 2.0e-5
+weight_decay: 0.01
+train_batch_size: 16
+eval_batch_size: 16
+gradient_accumulation_steps: 2
+warmup_ratio: 0.1
+fp16: true
+early_stopping_patience: 2
+metric_for_best_model: f1_macro
+max_grad_norm: 1.0

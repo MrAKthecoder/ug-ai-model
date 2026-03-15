@@ -1,0 +1,19 @@
+seed: 42
+max_samples: 10000
+text_column_priority:
+  - text
+  - tweet
+  - comment
+  - content
+label_column_priority:
+  - label
+  - class
+  - target
+hate_label_values:
+  - 1
+non_hate_label_values:
+  - 0
+train_ratio: 0.8
+val_ratio: 0.1
+test_ratio: 0.1
+temporal_holdout_ratio: 0.1
